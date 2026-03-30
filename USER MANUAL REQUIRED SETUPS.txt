@@ -1,0 +1,186 @@
+CONTACT :rkdeveloperstudio@gmail.com
+
+USER MANUAL: REQUIRED SETUPS
+
+1.DEFAULT LOGIN & ADMIN SECURITY USERNAME AND PASSWORDS
+--------------------------------------------------------
+Application Login:
+UserName :100
+PassWord :123
+
+Admin Security :
+UserName :123
+PassWord :123
+
+
+2. SMTP SETTINGS (EMAIL CONFIGURATION)
+-------------------------------------
+To enable email features like OTP verification and admin credential emails:
+
+1. Open the APPLICATION.
+
+2. Navigate to INVENTORY.
+
+3. On the LEFT PANEL, search for "CONTROL PANEL".
+
+4. In the CONTROL PANEL, locate the SMTP settings:
+   - No. 50 – Enter the sender email address used by the application.
+   - No. 51 – Enter the app password or SMTP password (for AppData login).
+   - No. 52 – SMTP Server (e.g., smtp.gmail.com)
+   - No. 53 – SMTP Port (e.g., 587)
+   - No. 54 – SSL Enable (1 for Yes, 0 for No)
+
+5. After filling all required fields, click SAVE.
+
+6. Test by sending a test email to ensure SMTP settings are working correctly.
+
+Note: Correct SMTP settings are required for OTP generation and email notifications.
+
+EMAIL APP PASSWORD / SMTP SETUP GUIDE
+------------------------------------
+
+This guide explains how to generate an app-specific password or configure SMTP settings for email notifications in the application (for OTP and admin credential emails). The instructions cover Gmail, Outlook/Hotmail, and general providers.
+
+------------------------------
+1. GMAIL (Google Account)
+------------------------------
+Requirements:
+- Gmail account with 2-Step Verification enabled.
+
+Steps:
+1. Go to https://myaccount.google.com/security
+2. Under "Signing in to Google", ensure "2-Step Verification" is ON.
+3. Once 2-Step Verification is enabled, go to "App passwords".
+4. Click "Select app" → choose "Other (Custom name)".
+5. Enter a name (e.g., "POS Application") → Click GENERATE.
+6. A 16-character app password will appear.
+7. Use this password in your application's SMTP setup:
+   - No. 50 – Your Gmail address (e.g., example@gmail.com)
+   - No. 51 – App Password (the 16-character code)
+   - No. 52 – SMTP Server: smtp.gmail.com
+   - No. 53 – SMTP Port: 587
+   - No. 54 – SSL Enable: 1 (Yes)
+
+Important:
+- Do not use your normal Gmail password; only use the App Password.
+- This password is required for OTP and admin credential emails.
+
+------------------------------
+2. OUTLOOK / HOTMAIL (Microsoft Account)
+------------------------------
+Requirements:
+- Microsoft account with 2-Step Verification enabled.
+
+Steps:
+1. Go to https://account.microsoft.com/security
+2. Under "Additional security options", enable Two-step verification.
+3. Scroll to "App passwords" → Click "Create a new app password".
+4. Copy the generated password.
+5. Enter the details in your application's SMTP setup:
+   - No. 50 – Your Outlook/Hotmail email (e.g., example@outlook.com)
+   - No. 51 – App Password (generated in step 4)
+   - No. 52 – SMTP Server: smtp.office365.com
+   - No. 53 – SMTP Port: 587
+   - No. 54 – SSL Enable: 1 (Yes)
+
+Note:
+- App password is required if Two-step verification is enabled.
+- Normal account password will NOT work if 2FA is ON.
+
+------------------------------
+3. OTHER PROVIDERS (Yahoo, Zoho, etc.)
+------------------------------
+Steps:
+1. Check if your email provider supports App Passwords (or “Third-party app access”).
+2. Enable 2-Factor Authentication if required.
+3. Generate an App Password or API password as instructed by your provider.
+4. Enter details in the application SMTP settings:
+   - No. 50 – Your email address
+   - No. 51 – App Password / SMTP password
+   - No. 52 – SMTP Server (as provided by email service)
+   - No. 53 – SMTP Port (usually 587 for TLS / 465 for SSL)
+   - No. 54 – SSL Enable (1 = Yes, 0 = No)
+
+------------------------------
+GENERAL NOTES
+------------------------------
+- Always test the SMTP settings by sending a test email after configuration.
+- Ensure your internet connection is active when sending emails.
+- If OTP or admin emails fail, verify the App Password, SMTP server, and SSL settings.
+- Keep App Passwords secure; do not share them publicly.
+- If you change your email password or security settings, you may need to generate a new App Password.
+
+
+
+3. COMPANY SETUP
+----------------
+To configure your company information in the system:
+
+1. Go to MAINPAGE after login.
+
+2. Click the (+) button located on the top right corner of the interface.
+
+3. Fill in all company details, such as:
+   - Company Name
+   - Email Address
+   - Contact Numbers
+   - Address, etc.
+4. Ensure that all required checkboxes are checked for Save Selected Details(like "✅").
+
+5. Click SAVE to finalize the company setup.
+
+Important:
+- All company details must be accurate for proper invoicing, email alerts, and report generation.
+- Make sure the email entered here matches the one used in SMTP setup.
+
+4. TIPS
+-------
+- Always SAVE your entries after making changes.
+- For email-related operations, ensure your INTERNET CONNECTION is active.
+- If email fails, check SMTP settings and company email for correctness.
+-------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------
+
+
+5.POS System Keyboard Shortcuts – User Notes
+
+1. Billing / Sales
+-------------------
+F1             → Return / Refund
+F2             → Product Search
+F3             → Customer
+F4             → Report
+F5             → Hold Bill
+F6             → Hold List
+CTRL+B         → Search Bill
+F7             → Reprint
+F8             → Discount
+F9             → Qty Change
+F10            → Checkout / Bill
+F11            → Payment
+F12            → Open Drawer
+
+2. Payment Shortcuts
+-------------------------
+Ctrl + C       → Cash Payment
+Ctrl + D       → Card Payment
+Ctrl + M       → Multi Payment
+Enter          → Continue / Confirm
+Esc            → Cancel
+
+3. Cart & Item Management
+---------------------------------
+Delete         → Remove selected item (Clear Line)
+Ctrl + R       → Repeat Item
+Ctrl + L       → Clear Line
+Ctrl + Shift + L → Clear All
+
+4. Navigation Keys
+---------------------------
+Up Arrow       → Move selection up in cart
+Down Arrow     → Move selection down in cart
+Tab / Shift+Tab → Move between input fields
+
+5. System / Exit
+-----------------------------
+Alt + F4       → Exit POS Application
